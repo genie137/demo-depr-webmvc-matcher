@@ -1,0 +1,8 @@
+spring:
+  mvc:
+    servlet:
+      path: /service
+
+logging:
+  level:
+    root: trace
